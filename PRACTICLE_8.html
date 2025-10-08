@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My College - Responsive Webpage</title>
+  <!-- Bootstrap CSS CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="bg-primary text-white text-center py-4">
+    <h1>My College</h1>
+    <p class="lead">Empowering Education for a Better Tomorrow</p>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">College</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#outcomes">Program Outcomes</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section id="vision" class="mb-5">
+      <h2 class="text-primary mb-3">Vision</h2>
+      <p>
+        To be a leading educational institution recognized globally for
+        excellence in teaching, research, and innovation.
+      </p>
+    </section>
+
+    <section id="mission" class="mb-5">
+      <h2 class="text-primary mb-3">Mission</h2>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          Provide quality education and foster a culture of lifelong learning.
+        </li>
+        <li class="list-group-item">
+          Encourage research and innovation to address real-world challenges.
+        </li>
+        <li class="list-group-item">
+          Develop responsible citizens who contribute positively to society.
+        </li>
+      </ul>
+    </section>
+
+    <section id="outcomes" class="mb-5">
+      <h2 class="text-primary mb-3">Program Specific Outcomes</h2>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          Ability to apply knowledge in engineering and technology to solve complex problems.
+        </li>
+        <li class="list-group-item">Develop analytical skills and critical thinking.</li>
+        <li class="list-group-item">Communicate effectively and work collaboratively in teams.</li>
+      </ul>
+    </section>
+
+    <section id="courses" class="mb-5">
+      <h2 class="text-primary mb-3">Courses Offered</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Bachelor of Engineering in Computer Science</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Bachelor of Engineering in Mechanical Engineering</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Bachelor of Engineering in Civil Engineering</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Bachelor of Engineering in Electronics and Communication</h5>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Master of Business Administration (MBA)</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="mb-5">
+      <h2 class="text-primary mb-3">Image Gallery of Events</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-4">
+          <img
+            src="https://via.placeholder.com/400x250?text=Event+1"
+            class="img-fluid rounded shadow"
+            alt="Event 1"
+          />
+        </div>
+        <div class="col-12 col-md-4">
+          <img
+            src="https://via.placeholder.com/400x250?text=Event+2"
+            class="img-fluid rounded shadow"
+            alt="Event 2"
+          />
+        </div>
+        <div class="col-12 col-md-4">
+          <img
+            src="https://via.placeholder.com/400x250?text=Event+3"
+            class="img-fluid rounded shadow"
+            alt="Event 3"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="recruiters" class="mb-5">
+      <h2 class="text-primary mb-3">Top Recruiters</h2>
+      <ul class="list-group">
+        <li class="list-group-item">Google</li>
+        <li class="list-group-item">Microsoft</li>
+        <li class="list-group-item">Amazon</li>
+        <li class="list-group-item">Infosys</li>
+        <li class="list-group-item">TCS</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white text-center py-3">
+    &copy; 2025 My College. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS Bundle CDN -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+</body>
+</html>
